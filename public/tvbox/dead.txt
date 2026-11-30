@@ -1,16 +1,17 @@
 http://2883.kstore.space/nzk/nzk0722.json	HTTPError
 http://52pan.top:81/api/v3/file/get/174964/%E5%90%BE%E7%88%B1%E8%AF%84%E6%B5%8B.m3u?sign=rPssLoffquDXszCARt6UNF8MobSa1FA27XomzOluJBY%3D%3A0	ConnectTimeout
 http://74.120.175.78/JK/XYQTVBox/dj.json	ConnectTimeout
+http://box.ufuzi.com/tv/qq/短剧频道/api.json	ConnectTimeout
 http://bp.tvbox.cam	返回HTML(非JSON)
 http://cdn.qiaoji8.com/tvbox.json	ConnectionError
 http://dp.sxtv.top:88/img	ConnectionError
-http://fish.y456y.com	返回HTML(非JSON)
+http://fish.y456y.com	ConnectionError
 http://fish.y456y.com/helper/	返回HTML(非JSON)
 http://fmys.top/fmys.json	HTTPError
 http://fty.333232.xyz/tv	返回HTML(非JSON)
 http://fty.888484.xyz/tv	返回HTML(非JSON)
 http://fty.xxooo.cf/tv	ConnectionError
-http://hb.小虎斑.site:25252/仅供测试	返回HTML(非JSON)
+http://hb.小虎斑.site:25252/仅供测试	ConnectTimeout
 http://hucongrong.web3v.work/风水/fxz/fxz.json	JSON解析失败(Expecting value: line 1755 column 124 (char 52853))
 http://jiduo.3116598.xyz	返回HTML(非JSON)
 http://meowtv.cn/tv	ConnectionError
@@ -21,8 +22,8 @@ http://pandown.pro/tvbox/tvbox.json	ConnectTimeout
 http://qxyc.cc/自用测试	HTTPError
 http://tjf1100.serv00.net/	返回HTML(非JSON)
 http://tv.laohu.cool/tvbox.json	ConnectionError
-http://tv.nxog.top/m	HTTPError
-http://tv.nxog.top/m/	HTTPError
+http://tv.nxog.top/m	ConnectTimeout
+http://tv.nxog.top/m/	ReadTimeout
 http://tv.nxog.top/m/111.php?ou=公众号欧歌	返回HTML(非JSON)
 http://tvbox.王二小放牛娃.top	返回HTML(非JSON)
 http://www.lyyytv.cn/yt/yt.json	HTTPError
@@ -42,9 +43,8 @@ http://我不是.摸鱼儿.com	返回HTML(非JSON)
 http://我不是.摸鱼儿.top	返回HTML(非JSON)
 http://我不是.肥猫.live/接口禁止贩卖	HTTPError
 http://肥猫.com	ConnectTimeout
-http://肥猫.net	返回HTML(非JSON)
-http://肥猫.net/tv	返回HTML(非JSON)
-https://0.wudaozhe.net/5/x4all.json	返回HTML(非JSON)
+http://肥猫.net	HTTPError
+http://肥猫.net/tv	HTTPError
 https://100km.top/0	ConnectionError
 https://12586.kstore.space/123.json	JSON 无 urls 也无 sites
 https://16151.kstore.space	返回HTML(非JSON)
@@ -54,7 +54,7 @@ https://4708.kstore.space/svip/svip.json	HTTPError
 https://6492.kstore.space/xnf/xnf.json	HTTPError
 https://8815.kstore.vip/tvbox/wmz	返回HTML(非JSON)
 https://9877.kstore.space/AnotherD/api.json	HTTPError
-https://9877.kstore.space/one.json	HTTPError
+https://9877.kstore.space/one.json	ReadTimeout
 https://9877.kstore.space/sun.json	HTTPError
 https://api.hgyx.vip/hgyx.json	JSON解析失败(Expecting value: line 7 column 4 (char 655))
 https://bitbucket.org/xduo/duoapi/raw/master/xpg.json	HTTPError
@@ -84,6 +84,7 @@ https://gitlab.com/duomv/dzhipy/-/raw/main/index.json	HTTPError
 https://gitlab.com/lzc1021lzc/hjfggzs.hjys/-/raw/main/hjys.free.json	返回HTML(非JSON)
 https://hb.xyyh.online/tvbox	ConnectionError
 https://iduo.us.ci/gt/leevi0709/one/main/config.bin	ConnectionError
+https://jiekou.netlify.app/svip.json	HTTPError
 https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json	HTTPError
 https://jihulab.com/xuanzhuapp/xzys/-/raw/main/xzvip.json	HTTPError
 https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer	HTTPError
@@ -93,6 +94,7 @@ https://www.iyouhun.com/tv/dc	返回HTML(非JSON)
 https://www.tangsan.fun/tv	ConnectTimeout
 https://www.wya6.cn/tv/yc.json	HTTPError
 https://www.饭太硬.cc/tv	返回HTML(非JSON)
+https://xkykmovie.com/api/maccms	JSON 无 urls 也无 sites
 https://xn--8owq8u.com/tv/	ConnectionError
 https://xn--biib-rp5imh.v.nxog.top/apitv.php	SSLError
 https://yydsys.top/duo	返回HTML(非JSON)
@@ -104,5 +106,4 @@ https://乐哥.xyz/Ting/Tshu.json	ConnectionError
 https://乐哥.xyz/dj.json	ConnectionError
 https://欧歌.v.nxog.top/m/	SSLError
 https://毒盒.com/tv	ConnectionError
-https://盒子迷.top/禁止贩卖	ConnectTimeout
 https://龙伊.top	返回HTML(非JSON)
