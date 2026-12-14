@@ -17,7 +17,6 @@ http://jiduo.3116598.xyz	返回HTML(非JSON)
 http://meowtv.cn/tv	ConnectionError
 http://miqk.cc/小米/DEMO.json	ConnectionError
 http://mzjk.top/禁止贩卖	ConnectionError
-http://mzrjk.top/VIP	TooManyRedirects
 http://ok321.top/ok	ConnectionError
 http://pandown.pro/tvbox/tvbox.json	ConnectTimeout
 http://qxyc.cc/自用测试	HTTPError
@@ -31,7 +30,7 @@ http://www.lyyytv.cn/yt/yt.json	HTTPError
 http://www.mpanso.com/小米/DEMO.json	HTTPError
 http://www.小不点.com	ConnectionError
 http://www.英格里希嗷呜.top/tv	返回HTML(非JSON)
-http://www.饭太硬.art/tv	返回HTML(非JSON)
+http://www.饭太硬.art/tv	HTTPError
 http://www.饭太硬.cc/tv	返回HTML(非JSON)
 http://www.饭太硬.com/tv	返回HTML(非JSON)
 http://www.饭太硬.net/tv	返回HTML(非JSON)
@@ -39,7 +38,7 @@ http://xhztv.top	返回HTML(非JSON)
 http://xn--b9w.l5.ca/	ConnectTimeout
 http://z.qiqiv.cn/123	返回HTML(非JSON)
 http://z.qiqiv.cn/666	返回HTML(非JSON)
-http://影视仓.com/	ConnectionError
+http://影视仓.com/	返回HTML(非JSON)
 http://我不是.摸鱼儿.com	返回HTML(非JSON)
 http://我不是.摸鱼儿.top	返回HTML(非JSON)
 http://我不是.肥猫.live/接口禁止贩卖	HTTPError
@@ -54,7 +53,7 @@ https://3043.kstore.space/bhvip/bh/box.json	返回HTML(非JSON)
 https://4708.kstore.space/svip/svip.json	HTTPError
 https://6492.kstore.space/xnf/xnf.json	HTTPError
 https://8815.kstore.vip/tvbox/wmz	返回HTML(非JSON)
-https://9877.kstore.space/AnotherD/api.json	ReadTimeout
+https://9877.kstore.space/AnotherD/api.json	HTTPError
 https://9877.kstore.space/one.json	HTTPError
 https://9877.kstore.space/sun.json	HTTPError
 https://api.hgyx.vip/hgyx.json	JSON解析失败(Expecting value: line 7 column 4 (char 655))
@@ -88,7 +87,6 @@ https://iduo.us.ci/gt/leevi0709/one/main/config.bin	ConnectionError
 https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json	HTTPError
 https://jihulab.com/xuanzhuapp/xzys/-/raw/main/xzvip.json	HTTPError
 https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer	HTTPError
-https://paste.c-net.org/MeemsStrut	ConnectTimeout
 https://qu.ax/uanw.json	返回HTML(非JSON)
 https://tv.菜妮丝.top	返回HTML(非JSON)
 https://www.iyouhun.com/tv/dc	返回HTML(非JSON)
